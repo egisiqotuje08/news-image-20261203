@@ -75,6 +75,34 @@ gentle-marten. Gate: BT ≥0,80, nol kalah margin ≥4. Quad QC 4 tahap.
 Force_Last: Submit ke-1 probe pagi; Submit ke-2 direncanakan sesudah hasil Rajya Sabha,
 klaim AS 13:30 UTC, Huang 15:00 UTC, Gukesh G8, Clipper 20:14 UTC.
 
+## Submit ke-5 v2 — date-discipline rebuild (3 Des 2026, sesi perbaikan rank-1)
+
+Diagnosis gap vs papan dev live (API 3 Des ±10:10 WIB): #1 teguezz 0,98978,
+#2 giotio 0,98960, incumbent ke-4 rank 189 (0,97727). Kelemahan ke-4: toll Kyiv
+10/19+ (konsensus terverifikasi 24 se-Ukraina: Interior Minister + BBC 25),
+scene abstrak, DATE CHECK terpotong, seleksi melewatkan cerita Kamis segar
+(Riyadh Houthi 01:59 AST 4 luka — Reuters; Korea 2 tahun martial law;
+Bougainville pernyataan Kamis Toroama; UN report Selasa).
+
+Perbaikan v2: lead Kyiv 24 + mourning Kamis; lead Riyadh; chip timestamp Kamis
+per cerita bergambar; DATE CHECK 12 baris menamai cerita lama yang didandani
+rival (Spanyol vote 29 Nov 184 kursi, MSF 27 Nov, Buffett/Caine 1 Des, Gaia
+2 Des, Myanmar 29 Nov, Alaska, Meksiko 6,8, tes antariksa China, UN report
+Selasa, arson gereja West Bank 1 Des); kartu UN date-noted "(Tue)" + reaksi
+Kamis; India 171 vs 163; Brent $95,53 02:05 GMT Kamis; Kim "7th China trip;
+first state visit in 44 years". Render PIL deterministik 2× hash sama
+(28d9e732...), 93.035 B (tie-break byte terkecil vs teguezz 186.028 B).
+
+Duel prejudge juri asli glm-5-3-flash (dossier teks; vision GLM via Multos
+terbukti membuang gambar): putaran 2 vs teguezz 6W-0L mean 0,950 margin 4-5;
+vs giotio 6W-0L mean 0,883; vs incumbent ke-4 4W-2L mean 0,717. Ultratier
+Astra: skor kriteria 4,9/4,8/4,6/4,5/4,2, prediksi rank 1-4, P(rank1) ±50%,
+verdict SUBMIT. CF vision scout bias posisi (instrumen lemah, dicatat apa
+adanya). Bukti: ke5work/glm-dossier-v2r2.json, duel-v2-r1.json.
+Quad QC: CHECK render+main.ts byte-identik; RECHECK hash 2 run + baca ulang
+1024/300px; CROSSCHECK duel GLM vs #1/#2/incumbent; FINAL CHECK kit check 0
+failed + verifikasi API pasca-submit.
+
 ## Submit ke-5 — readability + faithfulness fix (3 Des 2026)
 
 Incumbent Submit ke-4 (894cd94, dev WR 0,977270, 12W-0L vs anchor, bukan top-100):
