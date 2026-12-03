@@ -156,7 +156,7 @@ PANELS = [
          sub="N. Korea's first since 1982;\nXi pledges ties; Kim heads home"),
     dict(tag="SOUTH ASIA · POLITICS", color=GOLD, icon=icon_parliament, num="850 SEATS",
          head=["INDIA VOTES ON", "33% FOR WOMEN"],
-         sub="Upper house decides today;\nlower house said yes 363–166"),
+         sub="Delimitation vote today: upper\nhouse decides; lower said 363–166"),
     dict(tag="AMERICAS · FINANCE", color=NAVY, icon=icon_chart, num="AGE 96",
          head=["WORLD MOURNS", "WARREN BUFFETT"],
          sub="Tributes pour in for the\n'Oracle of Omaha'"),
