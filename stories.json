@@ -1,0 +1,452 @@
+{
+  "date_long": "THURSDAY, 3 DECEMBER 2026",
+  "key_numbers": [
+    {
+      "value": "850",
+      "label": "seats India votes on today"
+    },
+    {
+      "value": "10",
+      "label": "dead in Kyiv, toll rising"
+    },
+    {
+      "value": "224",
+      "label": "feared missing off Mauritania"
+    },
+    {
+      "value": "20,000",
+      "label": "Gaza tents flooded by storm"
+    },
+    {
+      "value": "$95.33",
+      "label": "Brent in Dec 3 Asian trade"
+    },
+    {
+      "value": "3,200 km",
+      "label": "Clipper's Earth flyby today"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "00:03",
+      "label": "UK EV data",
+      "dx": 30
+    },
+    {
+      "time": "05:30",
+      "label": "Delhi vote"
+    },
+    {
+      "time": "09:00",
+      "label": "Lugano OSCE"
+    },
+    {
+      "time": "13:30",
+      "label": "US claims",
+      "dx": -16
+    },
+    {
+      "time": "14:00",
+      "label": "Gukesh G8"
+    },
+    {
+      "time": "15:00",
+      "label": "Huang",
+      "dx": 16
+    },
+    {
+      "time": "20:14",
+      "label": "Clipper flyby"
+    }
+  ],
+  "lead": [
+    {
+      "city": "NEW DELHI",
+      "country": "INDIA",
+      "category": "POLITICS",
+      "region": "SOUTH ASIA",
+      "headline": "India's upper house votes on 850 seats, 33% for women",
+      "summary": "The Rajya Sabha resumes at 11 a.m. after debate past 2 a.m. Lower house passed it 363-166 on Dec 1.",
+      "source": "Reuters, Le Monde",
+      "lat": 28.61,
+      "lon": 77.21,
+      "scene": "vote",
+      "stat": "850 SEATS",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "KYIV",
+      "country": "UKRAINE",
+      "category": "CONFLICT",
+      "region": "EUROPE",
+      "headline": "Kyiv drone toll rises to 10; German embassy hit",
+      "summary": "Overnight count: 10 dead in Kyiv, 19+ across Ukraine. A drone damaged the German embassy.",
+      "source": "Reuters, Fox News",
+      "lat": 50.45,
+      "lon": 30.52,
+      "scene": "barrage",
+      "stat": "10 DEAD",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "TIANJIN",
+      "country": "CHINA",
+      "category": "DIPLOMACY",
+      "region": "EAST ASIA",
+      "headline": "Kim heads home as KCNA details Tianjin stop",
+      "summary": "KCNA confirmed Thursday Kim toured Tianjin. His train left late Wednesday, ending the first state visit since 1982.",
+      "source": "Yonhap, Reuters",
+      "lat": 39.13,
+      "lon": 117.2,
+      "scene": "train",
+      "stat": "SINCE 1982",
+      "status": "CONFIRMED"
+    }
+  ],
+  "cards": [
+    {
+      "city": "KHAN YOUNIS",
+      "country": "PALESTINE",
+      "category": "CLIMATE",
+      "region": "MIDDLE EAST",
+      "headline": "Gaza storm floods 20,000 tents on day two",
+      "summary": "Storm rain flooded 20,000 tents across Gaza. Nasser Hospital halted emergency services.",
+      "source": "Save the Children, Al Jazeera",
+      "lat": 31.35,
+      "lon": 34.31,
+      "scene": "tent",
+      "stat": "20,000 TENTS",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "NOUADHIBOU",
+      "country": "MAURITANIA",
+      "category": "DISASTER",
+      "region": "AFRICA",
+      "headline": "224 feared missing as boat toll is verified",
+      "summary": "Officials say 224 are missing from a Senegal boat. IOM says 176 reached Mauritania; checks continue today.",
+      "source": "IOM, AFP",
+      "lat": 20.93,
+      "lon": -17.03,
+      "scene": "ship",
+      "stat": "224 MISSING",
+      "status": "REPORTED"
+    },
+    {
+      "city": "KHASAB",
+      "country": "OMAN",
+      "category": "ENERGY",
+      "region": "MIDDLE EAST",
+      "headline": "Oil holds near $96 as Hormuz attacks mount",
+      "summary": "Brent traded at $95.33 in early Dec 3 Asian trade. Iran says two more tankers hit mines, unverified.",
+      "source": "Reuters, Aju Press",
+      "lat": 26.2,
+      "lon": 56.25,
+      "scene": "barrel",
+      "stat": "$95.33",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "WASHINGTON",
+      "country": "USA",
+      "category": "TECHNOLOGY",
+      "region": "AMERICAS",
+      "headline": "Nvidia chief faces Senate grilling on China chips",
+      "summary": "Huang testifies alone at 10 a.m. ET on China chip exports. Senators probe diversion claims.",
+      "source": "Senate Banking Cttee, USA Today",
+      "lat": 38.9,
+      "lon": -77.04,
+      "scene": "chip",
+      "stat": "10:00 ET",
+      "status": "OFFICIAL"
+    },
+    {
+      "city": "MONTEVIDEO",
+      "country": "URUGUAY",
+      "category": "DIPLOMACY",
+      "region": "AMERICAS",
+      "headline": "Mercosur summit opens amid Lula-Milei trade rift",
+      "summary": "The 69th summit opens today with an EU trade council. Brazil weighs a solo Canada deal.",
+      "source": "Reuters, EFE",
+      "lat": -34.9,
+      "lon": -56.16,
+      "scene": "summit",
+      "stat": "69TH SUMMIT",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "NUSA DUA",
+      "country": "INDONESIA",
+      "category": "ECONOMY",
+      "region": "SE ASIA",
+      "headline": "Danantara opens Bali forum seeking $30bn pledges",
+      "summary": "The New Asia Forum opens today in Nusa Dua. Danantara seeks $30bn in pledges over two days.",
+      "source": "Reuters, detikBali",
+      "lat": -8.8,
+      "lon": 115.23,
+      "scene": "crowd",
+      "stat": "$30BN",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "PASAY CITY",
+      "country": "PHILIPPINES",
+      "category": "JUSTICE",
+      "region": "SE ASIA",
+      "headline": "Duterte impeachment reaches Day 48 in Pasay",
+      "summary": "The impeachment court sits for Day 48 today. Sara Duterte is scheduled to testify on Dec 4.",
+      "source": "ABS-CBN, Inquirer",
+      "lat": 14.54,
+      "lon": 121.0,
+      "scene": "court",
+      "stat": "DAY 48",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "SYDNEY",
+      "country": "AUSTRALIA",
+      "category": "CLIMATE",
+      "region": "OCEANIA",
+      "headline": "Sydney passes 30C by breakfast in heatwave",
+      "summary": "Sydney Airport topped 30C by 8:40 a.m. today. Western suburbs face 40C on Friday.",
+      "source": "Bureau of Meteorology, SMH",
+      "lat": -33.87,
+      "lon": 151.21,
+      "scene": "sun",
+      "stat": "40C+",
+      "status": "OFFICIAL"
+    },
+    {
+      "city": "LUGANO",
+      "country": "SWITZERLAND",
+      "category": "DIPLOMACY",
+      "region": "EUROPE",
+      "headline": "OSCE ministers open Lugano council today",
+      "summary": "57 states open the OSCE council in Lugano today. Chairs for 2027-29 remain undecided.",
+      "source": "OSCE, Lugano Tribune",
+      "lat": 46.0,
+      "lon": 8.95,
+      "scene": "pact",
+      "stat": "57 STATES",
+      "status": "OFFICIAL"
+    },
+    {
+      "city": "OMAHA",
+      "country": "USA",
+      "category": "ECONOMY",
+      "region": "AMERICAS",
+      "headline": "Berkshire steadies as Abel era begins",
+      "summary": "Berkshire shares steady as the Abel era begins. Tributes honor Buffett, who died Dec 1 at 96.",
+      "source": "Barron's, WSJ",
+      "lat": 41.26,
+      "lon": -95.93,
+      "scene": "chart",
+      "stat": "AGE 96",
+      "status": "CONFIRMED"
+    },
+    {
+      "city": "ATLANTIC",
+      "country": "OFF WEST AFRICA",
+      "category": "SPACE",
+      "region": "GLOBAL",
+      "headline": "Europa Clipper slingshots past Earth today",
+      "summary": "Clipper flies 3,200 km over the Atlantic at 20:14 UTC. All nine instruments collect data.",
+      "source": "NASA, EarthSky",
+      "lat": 5.0,
+      "lon": -20.0,
+      "scene": "rocket",
+      "stat": "3,200 KM",
+      "status": "OFFICIAL"
+    },
+    {
+      "city": "BANJUL",
+      "country": "GAMBIA",
+      "category": "POLITICS",
+      "region": "AFRICA",
+      "headline": "Gambia campaign ends today; vote Saturday",
+      "summary": "Campaigning ends today before Saturday's vote. President Barrow seeks a third term.",
+      "source": "AP, Reuters",
+      "lat": 13.45,
+      "lon": -16.58,
+      "scene": "vote",
+      "stat": "VOTE SAT",
+      "status": "CONFIRMED"
+    }
+  ],
+  "brief": [
+    {
+      "headline": "Gaza hospitals face first day past funded diesel",
+      "source": "WHO/OCHA",
+      "region": "MIDDLE EAST"
+    },
+    {
+      "headline": "M5.4 quake strikes north of Tobelo before dawn",
+      "source": "USGS, HKO",
+      "region": "SE ASIA"
+    },
+    {
+      "headline": "Korea starts logging crypto wallet transfers",
+      "source": "Seoul Econ Daily",
+      "region": "EAST ASIA"
+    },
+    {
+      "headline": "flydubai restarts Dubai-Tel Aviv flights today",
+      "source": "AFP, Reuters",
+      "region": "MIDDLE EAST"
+    },
+    {
+      "headline": "UK electric cars hit record 34.3% share",
+      "source": "Reuters",
+      "region": "EUROPE"
+    },
+    {
+      "headline": "US jobless claims, ISM services due today",
+      "source": "Labor Dept, ISM",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Rams host Chiefs in Thursday night playoff push",
+      "source": "USA Today",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Gukesh faces must-win Game 8 vs Sindarov",
+      "source": "Chess.com, FIDE",
+      "region": "EUROPE"
+    },
+    {
+      "headline": "Salesforce sinks 10%, Snowflake jumps 8% on AI",
+      "source": "WSJ, Investors.com",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Dow leads as investors rotate out of tech",
+      "source": "Reuters",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Fed hike fully priced; yields hold above 5%",
+      "source": "WSJ, CME FedWatch",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "El Salvador gang mass trial enters third day",
+      "source": "Reuters, AFP",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Brazil economy shrinks first time since 2021",
+      "source": "Reuters, IBGE",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Yen stays in intervention zone as Tokyo opens",
+      "source": "Dow Jones, MUFG",
+      "region": "EAST ASIA"
+    },
+    {
+      "headline": "China's twin lab spacecraft begin docking tests",
+      "source": "Reuters, Xinhua",
+      "region": "EAST ASIA"
+    },
+    {
+      "headline": "Thailand showcases Chud Thai after UNESCO listing",
+      "source": "TAT, CNN",
+      "region": "EAST ASIA"
+    },
+    {
+      "headline": "Toroama vows lawful path after Bougainville no",
+      "source": "PINA, Business Melanesia",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "NZ writ day passes as recounts hold up result",
+      "source": "RNZ, Xinhua",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "Flinders Island fire still threatens Wingaroo",
+      "source": "Tasmania Fire Service",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "ASX futures rise 0.8% after soft GDP print",
+      "source": "ABS, CNBC",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "Virgin staff waive fees as pay fight widens",
+      "source": "ABC News",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "Pacific tuna talks press on in Port Vila",
+      "source": "PINA, FFA",
+      "region": "OCEANIA"
+    },
+    {
+      "headline": "Epstein files bill awaits Trump's decision",
+      "source": "Reuters, CNN",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "California mudslide threat lingers; more rain due",
+      "source": "AP, NWS",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Estonia-Russia border stays shut for third day",
+      "source": "AP, ERR",
+      "region": "EUROPE"
+    },
+    {
+      "headline": "Haaland's 178th City goal seals 2-0 Leeds win",
+      "source": "Reuters, Man City",
+      "region": "EUROPE"
+    },
+    {
+      "headline": "Hasina return standoff: 13 days to Dec 16",
+      "source": "Reuters",
+      "region": "SOUTH ASIA"
+    },
+    {
+      "headline": "Blue Nile exodus strains clinics, shelters",
+      "source": "UN, IOM",
+      "region": "AFRICA"
+    },
+    {
+      "headline": "Sudan courts mediators after UAE quit Quad",
+      "source": "Reuters",
+      "region": "AFRICA"
+    },
+    {
+      "headline": "Mexico swaps 195.9bn pesos of debt to 2047",
+      "source": "Reuters",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Lutnick agrees to testify after subpoena threat",
+      "source": "Reuters, AP",
+      "region": "AMERICAS"
+    },
+    {
+      "headline": "Pope condemns West Bank church attacks",
+      "source": "CNN, Reuters",
+      "region": "MIDDLE EAST"
+    },
+    {
+      "headline": "Dollar at 21-month high; gold slips, yen past 160",
+      "source": "Reuters, CNBC",
+      "region": "GLOBAL"
+    }
+  ],
+  "date_check": [
+    "Buffett dies at 96 - Dec 1",
+    "Gaia DR4 star map - Dec 2",
+    "Papua unrest, 17 dead - Dec 2",
+    "UN Lebanon report - Dec 1",
+    "Myanmar bus crash - Nov 29",
+    "Michael Caine dies - Dec 1"
+  ],
+  "footer_sources": "Every story above happened or was first reported on Thursday 3 December 2026 (some timezone). Sources named per story."
+}
