@@ -74,3 +74,60 @@ jalur, model berbeda dari builder): playoff 2 arah vs papan atas teguezz-44, qpm
 gentle-marten. Gate: BT ≥0,80, nol kalah margin ≥4. Quad QC 4 tahap.
 Force_Last: Submit ke-1 probe pagi; Submit ke-2 direncanakan sesudah hasil Rajya Sabha,
 klaim AS 13:30 UTC, Huang 15:00 UTC, Gukesh G8, Clipper 20:14 UTC.
+
+## Submit ke-5 — readability + faithfulness fix (3 Des 2026)
+
+Incumbent Submit ke-4 (894cd94, dev WR 0,977270, 12W-0L vs anchor, bukan top-100):
+menang kriteria 1-2, kalah 2 call kriteria 3 readability ("dense text illegible at
+300px... data dump"), ding faithfulness: 850 tanpa kata "proposed", mata uang
+Brazil/Meksiko, baris garbled Abel/OSCE/DATE CHECK.
+
+### Koreksi fakta (verifikasi ulang 3 Des, ≥2 sumber cerita utama)
+
+- India: 850 = usulan plafon Lok Sabha 550→850 (132nd Amendment), BUKAN kursi
+  Rajya Sabha (245, efektif 244, ambang 163). Headline ke-5: "Upper house votes on
+  proposed 850 seats"; ringkasan menyebut 245 hari ini, 363-166 pada 1 Des, perlu
+  163. Sumber: Reuters/ANI + PRS summary via Nevo Legal, Jagran Josh (voting
+  elektronik Kamis 3 Des).
+- Kyiv: serangan Rabu 2 Des; update toll 3 Des 01:58 IST Reuters: Kyiv 10 tewas,
+  50+ luka; Ukraina 19+ (Kharkiv bus station 6). Ke-5 membingkai "Dec 3 update"
+  dengan cakupan kota vs nasional eksplisit. Sumber: Reuters + Fox News.
+- Brent: $95,53 pada 02:05 GMT 3 Des (Reuters), naik hari ketiga; klaim ranjau
+  Hormuz diatribusikan ke Iran/IRGC. Menggantikan $95,33 sesi awal.
+- Mauritania: toll dipersengketakan — BBC (Bargny): 171 selamat dari 395, 224
+  dikhawatirkan tewas; konsul: 177 mencapai darat. Ke-5 menulis keduanya, badge
+  REPORTED; angka incumbent "176 reached alive" yang tidak rekonsiliasi dibuang.
+- Brazil/Meksiko: GDP Brazil -0,4% q/q dirilis 2 Des (IBGE/Reuters), real melemah
+  3 Des; swap Meksiko 195,86 miliar peso Meksiko. Ke-5 menulis "Mexican pesos" dan
+  "real slips" terpisah eksplisit.
+- Abel/Buffett: headline "Abel era begins; Buffett died Dec 1 at 96" (brief 48),
+  overlay "AGE 96" raksasa dibuang. OSCE: "chairs for 2027-2029 open" dieja penuh.
+- UN Lebanon: laporan OHCHR 1 Des dimasukkan sebagai kartu dengan tanggal eksplisit
+  "(Dec 1)" di teks (papan atas memimpinnya tanpa catatan tanggal); DATE CHECK
+  ke-5 bersih 2 baris tanpa overlap.
+
+### Redesign (menang kriteria 3/5 tanpa kehilangan 1-2)
+
+48 cerita, 10 region (Americas dipecah Utara/Selatan), 15 bergambar. Scene lead
+78px, headline lead 19px serif, headline kartu 14px, ringkasan ≤2 baris, nol
+overlap/trunkasi (verifikasi full-res), uji 300px: tanggal + 3 headline lead
+terbaca <1 detik (entry-ke5b-300.png). Render deterministik 2× hash sama
+(b53b0a3e...), 228.413 B.
+
+### Duel + gate
+
+Jalur vision terverifikasi mati 3 Des: Multos adapter membuang gambar (GLM/Astra/
+Haiku/Mimo semua "no image"), verboo GLM 409 text-only, ssh vm-3-108 tertutup,
+CF llama-4-scout bias posisi ekstrem (winner=A nyaris selalu; playoff 48 duel
+BT 0,4988 — instrumen tidak valid, dicatat apa adanya). Gate dijalankan duel
+dossier model juri asli z-ai/glm-5.3-flash (Multos teks, dossier transkrip isi
+gambar + spek craft terukur): playoff 48 duel 2 arah vs incumbent ke-4 + top-3
+dev (teguezz 0,989780, giotio 0,989596, nimble 0,989368): 47W-1L, BT 0,8875,
+nol kalah margin ≥4, H2H vs incumbent 11-1 (mean 0,858). Gate BT≥0,80 LOLOS.
+Ultratier Astra (Multos openai-gpt6-astra): ke-5 #1 di antara lima (P 60%),
+dimensi decisif faithfulness/tanggal, terlemah craft thumbnail; estimasi field
+52 ≈ #8 (P#1 6%) — label jujur: unggul terukur atas papan atas teridentifikasi,
+bukan jaminan rank 1 field penuh. Bukti: ke5work/duel-ke5b-dossier.json,
+duel-ke5-playoff.json (scout), astra-ke5.txt, entry-ke5b-300.png.
+Force_Last: Submit ke-1 probe pagi; Submit ke-2 direncanakan sesudah hasil Rajya Sabha,
+klaim AS 13:30 UTC, Huang 15:00 UTC, Gukesh G8, Clipper 20:14 UTC.

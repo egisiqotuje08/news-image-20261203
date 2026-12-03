@@ -1,32 +1,42 @@
 # news-image-20261203 — 3 December 2026 in one image
 
-![Competition](https://make.fun/badge/news-image-20261203.svg)
-![Rank](https://make.fun/badge/news-image-20261203/egisiqotuje08/news-image-20261203/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261203/egisiqotuje08/news-image-20261203/reward.svg)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/egisiqotuje08/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/egisiqotuje08/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 [View the bounty on make.fun](https://make.fun/bounty/news-image-20261203)
 
 ## What this is
 
 One poster that sums up the world news of **Thursday 3 December 2026**: 48 dated
-stories across 9 regions, every one of which happened or was first reported on
-3 December 2026 in some time zone.
+stories across 10 regions, every one of which happened or was first reported on
+3 December 2026 in some time zone, unless date-noted on the poster.
 
-- **3 lead stories** — India's upper house votes on 850 seats with 33% reserved
-  for women; Kyiv's overnight drone toll rises to 10 dead with the German embassy
-  hit; Kim Jong Un heads home as KCNA details his Tianjin stop, the first North
-  Korean state visit to China since 1982.
-- **12 pictured cards** — Gaza storm floods 20,000 tents; 224 feared missing off
-  Mauritania; oil near $96 as Hormuz attacks mount; Nvidia's chief faces a Senate
-  grilling; the Mercosur summit opens; Danantara seeks $30bn in Bali; Duterte's
-  impeachment trial reaches Day 48; Sydney passes 30C by breakfast; OSCE ministers
-  open their Lugano council; Berkshire steadies as the Abel era begins; Europa
-  Clipper slingshots past Earth; Gambia's campaign ends before Saturday's vote.
-- **33 one-line briefs** (stories 16–48), each with its source.
+- **3 lead stories** — Kyiv counts 10 dead in the Dec 3 toll update (19+ across
+  Ukraine, German embassy damaged); India's upper house votes on the proposed
+  850-seat Lok Sabha (ceiling 550 to 850, 33% for women; lower house passed it
+  363-166 on Dec 1); Kim Jong Un heads home as KCNA details his Tianjin stop, the
+  first North Korean state visit to China since 1982.
+- **12 pictured cards** — the UN's Lebanon war-crimes findings (report dated
+  Dec 1 on the poster); 224 feared dead off Mauritania with the toll still
+  disputed; Gaza's storm floods 20,000 tents; Brent at $95.53 as Hormuz mine
+  claims mount; Nvidia's chief faces the Senate; the Epstein files bill reaches
+  Trump's desk; Estonia shuts its Russia border; Gukesh must win Game 8; the
+  Mercosur summit opens; Danantara seeks $30bn in Bali; Duterte's impeachment
+  trial reaches Day 48; Europa Clipper flies by Earth at 20:14 UTC.
+- **33 one-line briefs** (stories 16–48), each with its source — including
+  Brazil's GDP fall and slipping real, Mexico's 195.9bn-peso debt swap, and the
+  Greg Abel era beginning at Berkshire after Warren Buffett's death on Dec 1.
 - A **UTC timeline** of the day, six **key numbers**, a numbered **world map**,
-  region counts, per-story confidence badges (CONFIRMED / OFFICIAL / REPORTED),
-  and a **DATE CHECK** box naming the big stories of earlier days that were
-  deliberately left out instead of being dressed up as today's.
+  per-story confidence badges (CONFIRMED / OFFICIAL / REPORTED), and a **DATE
+  CHECK** box naming the big stories of earlier days that were deliberately
+  left out instead of being dressed up as today's.
+
+Submit ke-5 redesigns the layout for 300px legibility (larger lead scenes and
+headlines, two-line summaries, no overlapping text) and corrects the previous
+version's factual dings: the 850 seats are now labelled proposed, the Kyiv toll
+carries its Dec 3 scope, the Mauritania toll shows both disputed counts, and
+Brazil's real is kept distinct from Mexico's pesos.
 
 Every story names its sources on the poster; the full story data is in
 `stories.json`.
