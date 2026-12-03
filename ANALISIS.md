@@ -159,3 +159,40 @@ bukan jaminan rank 1 field penuh. Bukti: ke5work/duel-ke5b-dossier.json,
 duel-ke5-playoff.json (scout), astra-ke5.txt, entry-ke5b-300.png.
 Force_Last: Submit ke-1 probe pagi; Submit ke-2 direncanakan sesudah hasil Rajya Sabha,
 klaim AS 13:30 UTC, Huang 15:00 UTC, Gukesh G8, Clipper 20:14 UTC.
+
+## Submit ke-6 — big-scene legibility rebuild (3 Des 2026)
+
+Papan dev live (API 3 Des ±13:15 WIB, mf-curl): #1 mellow-ibis-76 0,985975,
+#2 golden-quasar-43-2305 0,985831, #3 waphanan 0,985528; incumbent ke-5
+0,982844 rank 33/4.308 (gap 0,00313). Diagnosis: #1 menang craft (scene
+raksasa, whitespace, 29 cerita) tetapi kalah breadth (India/Epstein/Gukesh
+hanya brief) dan DATE CHECK hanya 4 item; #2/#3 mendandani peristiwa lama
+(tes antariksa China Okt, kebakaran gereja 1 Des, Spanyol 29 Nov, Paus 1 Des)
+sebagai berita Kamis.
+
+Perbaikan ke-6: masthead + band angka kunci navy; scene lead 64px → 116px
+dengan chip stat merah besar; kartu 4 kolom scene-top (banner selebar kartu);
+tipografi pendukung naik (headline kartu 13px, ringkasan 10px, brief 9,7px,
+DATE CHECK 9,4px); uji 300px: tanggal + 3 headline lead + angka kunci +
+mayoritas headline kartu terbaca. Fakta diperbarui terverifikasi 3 Des UTC:
+Kyiv 24 tewas (Mendagri) dengan BBC 25 disebut eksplisit; kartu baru Kim Keon
+Hee 5 tahun/9 total (Reuters/Yonhap, Kamis); Copernicus November +2,05C
+bulan pertama >2C (AP/TBS); Hasina menunda pulang 16 Des (Reuters, audio
+belum terverifikasi); Rajya Sabha 175 vs 163 voting Kamis 11:00 IST; Brent
+$95,53 02:05 GMT (Reuters). Estonia + Bougainville turun ke brief. 48 cerita
+dipertahankan. Render deterministik 2× hash sama (85619fd4...), 84.814 B
+(tie-break byte terkecil vs #1 ±156 KB webp).
+
+Duel prejudge juri asli glm-5-3-flash (dossier teks setia + spek craft
+terukur; vision GLM via Multos mati terverifikasi): 16/16 menang — vs #1
+4W-0L mean 0,775 margin 3/3/2/3; vs #2 0,925; vs #3 0,875; vs ke-5 4W-0L
+0,850. Konfirmasi putaran 2 (tipografi brief/DATE CHECK diperbesar): 8/8
+menang, mean sama. Ultratier Astra: KE6 #1 dari lima, P(mengalahkan #1) 58%,
+verdict SUBMIT; dimensi decisif kriteria 1 (+2) dan 2 (+3), terlemah craft
+300px teks kecil. CF vision scout tidak valid (bias posisi, 7/24 valid) —
+dicatat apa adanya, tidak dipakai gate. Bukti: ke6work/glm-dossier-ke6-r2.json,
+glm-dossier-ke6-r2confirm.json, astra-ke6.txt, compare-300.png.
+Quad QC: CHECK render 2× hash + main.ts byte-identik + PNG chunk CRC valid;
+RECHECK visual 1024/300px + fakta ≥2 sumber; CROSSCHECK duel GLM vs
+#1/#2/#3/ke-5 + Astra; FINAL CHECK kit check 0 failed + verifikasi API
+pasca-submit.
