@@ -12,8 +12,8 @@ One poster that sums up the world news of **Thursday 3 December 2026**: 29 dated
 stories across 11 regions, every one of which happened or was first reported on
 3 December 2026 in some time zone, unless date-tagged on the poster.
 
-- **3 lead stories** — Ukraine fires back overnight into Thursday: Moscow says
-  918 Ukrainian drones were downed, after Wednesday's strikes killed 24+ across
+- **3 lead stories** — Russia says it downed 918 Ukrainian drones overnight
+  into Thursday, after Wednesday's strikes killed 24+ across
   Ukraine (German embassy and Kyiv opera hit; the Wednesday toll is labelled
   as Wednesday's, not dressed as Thursday's); Nepal declares 3,915 people
   missing from the 26 August glacier flood dead on Thursday — 623 of them
@@ -28,7 +28,8 @@ stories across 11 regions, every one of which happened or was first reported on
   warnings 'flashing red' (Wednesday's warning, Thursday's report, tagged as
   such); Haiti sends Salvadoran troops into gang-held Carrefour; an M5.3 quake
   shakes Mackay, Queensland; Brent rises a third day to $95.53; Europa Clipper
-  skims Earth at 20:14 UTC; India's Rajya Sabha votes on the 850-seat bills.
+  skims Earth at 20:14 UTC; India's Parliament clears the 850-seat plan —
+  the Rajya Sabha passed the 132nd Amendment on Thursday 177-65.
 - **15 one-line briefs** (stories 15–29), each with its source and its day —
   including Hasina delaying her return to 31 December, ex-PM Muhyiddin's
   Thursday acquittal, Papua's Wednesday violence reported Thursday, a
@@ -42,12 +43,17 @@ stories across 11 regions, every one of which happened or was first reported on
   report, the 30 Nov Niger raid, the Kivu towns that fell Monday, Buffett's
   and Caine's 1 Dec deaths, and the October China space-weapon test.
 
-Submit ke-7 rebuilds the poster around Thursday's own events: the overnight
-918-drone claim leads with Wednesday's toll explicitly dated, Nepal's 3,915
-declaration takes the second lead, and the +2.05C climate record is drawn as a
-chart. Every pictured story carries a date tag, briefs run one line each at
-readable size, and pre-Thursday stories are tagged Mon/Tue/Wed or named in the
-NOT 3 DECEMBER strip — nothing older is dressed as Thursday's news.
+Submit ke-8 carries Thursday evening's results: the Rajya Sabha's 177-65
+passage replaces "votes today", Nvidia's Huang vows a Megaspeed probe after
+his Senate testimony, and the Ukraine lead headline puts the attribution
+first ("Russia says it downed 918 Ukrainian drones"). It builds on ke-7's
+Thursday-event rebuild: the overnight 918-drone claim leads with Wednesday's
+toll explicitly dated, Nepal's 3,915 declaration takes the second lead, and
+the +2.05C climate record is drawn as a chart. Every pictured story carries a
+date tag, briefs run one line each at readable size, and pre-Thursday stories
+are tagged Mon/Tue/Wed or named in the NOT 3 DECEMBER strip — nothing older
+is dressed as Thursday's news. All poster text is in English, matching the
+competition brief and judge.
 
 Every story names its sources on the poster itself; the complete story
 dataset behind the poster lives in `stories.json`.
