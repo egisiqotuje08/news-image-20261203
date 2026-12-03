@@ -1,9 +1,10 @@
 // news-image-20261203 — poster berita satu halaman, Kamis 3 Desember 2026.
 //
-// Poster memuat 48 cerita dari stories.json: 3 lead, 12 kartu bergambar,
-// 33 brief. Setiap cerita terjadi atau pertama dilaporkan Kamis 3 Des 2026
-// (suatu zona waktu), kecuali catatan tanggal menyebut lain; sumber tiap
-// cerita tercantum di poster.
+// Poster memuat 29 cerita dari stories.json: 3 lead, 11 kartu bergambar,
+// 15 brief. Setiap cerita terjadi atau pertama dilaporkan Kamis 3 Des 2026
+// (suatu zona waktu), kecuali tag tanggal menyebut lain (Mon/Tue/Wed);
+// sumber tiap cerita tercantum di poster. Lead Kamis: klaim 918 drone,
+// Nepal 3.915 dinyatakan meninggal, November pertama di atas 2C.
 //
 // entry.png dirender deterministik dengan Pillow dari stories.json:
 // input sama selalu menghasilkan gambar sama, piksel demi piksel.

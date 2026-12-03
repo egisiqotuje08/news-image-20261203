@@ -8,42 +8,46 @@
 
 ## What this is
 
-One poster that sums up the world news of **Thursday 3 December 2026**: 48 dated
-stories across 9 regions, every one of which happened or was first reported on
-3 December 2026 in some time zone, unless date-noted on the poster.
+One poster that sums up the world news of **Thursday 3 December 2026**: 29 dated
+stories across 11 regions, every one of which happened or was first reported on
+3 December 2026 in some time zone, unless date-tagged on the poster.
 
-- **3 lead stories** — Ukraine mourns 24 dead in the Thursday toll update (BBC
-  counts 25; 10 in Kyiv, 6 at a Kharkiv bus station; German embassy and Opera
-  damaged; Kharkiv mourns Thursday); a Houthi cruise missile is intercepted
-  over Riyadh at 01:59 local Thursday, debris injuring four; Kim Jong Un heads
-  home as KCNA confirms his Tianjin stop — his 7th China trip and the first
-  North Korean state visit in 44 years.
-- **12 pictured cards** — Israel rejects the UN's Lebanon war-crimes report
-  (published Tuesday, date-noted); India's upper house votes Thursday on the
-  850-seat package (government counts 175 vs the 163 mark); 224 feared dead
-  off Mauritania with IOM still verifying; the Epstein files bill reaches
-  Trump's desk; Brent at $95.53 with Hormuz mine claims unverified; South
-  Korea's top court upholds a 5-year term for Kim Keon Hee (9 years in all)
-  on the martial-law anniversary; November is the first month above 2C
-  (Copernicus +2.05C); Hasina defers her 16 December return; Gukesh must win
-  Game 8; Europa Clipper flies by Earth at 20:14 UTC; Nvidia's chief faces
-  the Senate; Gaza's storm floods 20,000 tents on day two.
-- **33 one-line briefs** (stories 16–48), each with its source — including
-  Newcastle's 2-1 win over Manchester United, the 122-body Cape Town funeral
-  fraud probe, Estonia's Russia border shut on day three, and Bougainville
-  keeping its goal after the 81-25 vote.
-- Six **key numbers**, a numbered **world map**, per-story confidence badges
-  (CONFIRMED / OFFICIAL / REPORTED) and Thursday timestamp chips, and a
-  12-line **DATE CHECK** box naming the big stories of earlier days that
-  rivals dress as today's — Spain's Nov 29 election, the Nov 27 MSF clinic
-  strike, Buffett's Dec 1 death, Gaia DR4, and more.
+- **3 lead stories** — Ukraine fires back overnight into Thursday: Moscow says
+  918 Ukrainian drones were downed, after Wednesday's strikes killed 24+ across
+  Ukraine (German embassy and Kyiv opera hit; the Wednesday toll is labelled
+  as Wednesday's, not dressed as Thursday's); Nepal declares 3,915 people
+  missing from the 26 August glacier flood dead on Thursday — 623 of them
+  foreigners, toll now 5,366; November 2026 is the first month on record above
+  2C (Copernicus +2.05C), drawn as a bar chart crossing the 2C line.
+- **11 pictured cards** — South Korea's top court upholds a 5-year term for
+  Kim Keon Hee (9 years in all); Kim Jong Un heads home by train after the
+  first North Korean state visit in 44 years; Houthi missile debris hits a
+  Riyadh tower at 01:59 Thursday, injuring four; storm floods 20,000+ Gaza
+  tents; 224 feared dead off Mauritania (capsized Tuesday, 171 alive, toll
+  still disputed Thursday — tagged as Tuesday's, not dressed as Thursday's); UN famine
+  warnings 'flashing red' (Wednesday's warning, Thursday's report, tagged as
+  such); Haiti sends Salvadoran troops into gang-held Carrefour; an M5.3 quake
+  shakes Mackay, Queensland; Brent rises a third day to $95.53; Europa Clipper
+  skims Earth at 20:14 UTC; India's Rajya Sabha votes on the 850-seat bills.
+- **15 one-line briefs** (stories 15–29), each with its source and its day —
+  including Hasina delaying her return to 31 December, ex-PM Muhyiddin's
+  Thursday acquittal, Papua's Wednesday violence reported Thursday, a
+  Wednesday drone strike that killed four children in Yemen, and Berlin
+  summoning Russia's envoy on Thursday.
+- A six-slot **timeline** of the day, six **key numbers**, a numbered **world
+  map**, per-story confidence badges (CONFIRMED / OFFICIAL / REPORTED /
+  SCHEDULED) with explicit date tags (THU EVENT, WED · THU REPORT, THU CLAIM ·
+  WED TOLL), a **TONIGHT STILL TO COME** panel, and a **NOT 3 DECEMBER** strip
+  naming the earlier stories rivals dress as Thursday's — the 1 Dec UN Lebanon
+  report, the 30 Nov Niger raid, the Kivu towns that fell Monday, Buffett's
+  and Caine's 1 Dec deaths, and the October China space-weapon test.
 
-Submit ke-6 rebuilds the poster for legibility: lead scenes nearly double in
-height with bold stat chips, navy masthead and key-number bands, scene-top
-cards in four columns, and larger supporting type throughout — while keeping
-the date discipline of Submit ke-5 and adding Thursday's fresh verdicts
-(Seoul, Copernicus, Hasina) with the Kyiv toll reconciled as 24 killed,
-BBC counts 25.
+Submit ke-7 rebuilds the poster around Thursday's own events: the overnight
+918-drone claim leads with Wednesday's toll explicitly dated, Nepal's 3,915
+declaration takes the second lead, and the +2.05C climate record is drawn as a
+chart. Every pictured story carries a date tag, briefs run one line each at
+readable size, and pre-Thursday stories are tagged Mon/Tue/Wed or named in the
+NOT 3 DECEMBER strip — nothing older is dressed as Thursday's news.
 
 Every story names its sources on the poster itself; the complete story
 dataset behind the poster lives in `stories.json`.

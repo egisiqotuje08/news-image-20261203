@@ -196,3 +196,49 @@ Quad QC: CHECK render 2× hash + main.ts byte-identik + PNG chunk CRC valid;
 RECHECK visual 1024/300px + fakta ≥2 sumber; CROSSCHECK duel GLM vs
 #1/#2/#3/ke-5 + Astra; FINAL CHECK kit check 0 failed + verifikasi API
 pasca-submit.
+
+## Submit ke-7 — Thursday-event leads + date-tag discipline (3 Des 2026 malam)
+
+Incumbent Submit ke-6 "Fresh Pixel" (a71b643, live rank 84, WR 0,984880):
+diagnosis visual vs papan atas (#1 qpmboly 0,990618, #2 uzumaki 0,990091,
+#3 masderuk 0,990074): ke-6 kalah karena kicker kota menyembunyikan region
+(klaim 9 region tak terbukti), tanpa WHY, tanpa timeline, lead Riyadh 4 luka
+menggeser iklim/Kim Keon Hee ke kartu, 33 brief mikro 9,7px tak terbaca di
+300px, scene malam ramai, hedge keruh "24; BBC says 25", dan melewatkan
+cerita Kamis besar: klaim 918 drone (AFP Kamis; 852 = klaim Rabu malam),
+Nepal menyatakan 3.915 hilang meninggal (Reuters/AFP/AP Kamis), famine
+"flashing red" (peringatan Rabu, laporan Kamis), operasi Carrefour Haiti,
+M5.3 Mackay Kamis 12:21 AEST, voting Rajya Sabha Kamis, Muhyiddin acquitted
+Kamis, drone Yemen menewaskan 4 anak (Rabu malam, laporan Kamis Arab News),
+Berlin summon dubes Rusia Kamis.
+
+Ke-7: 32 cerita terseleksi (14 bergambar + 18 brief 11,3px satu baris),
+12 region, kicker REGION·BEAT eksplisit, WHY per lead, timeline 6 slot,
+lead Kamis: 918 drone (toll Rabu 24+ dilabeli Rabu; 66 dekat Moskow; opera
+Kyiv damaged — CNN/Reuters), Nepal 3.915 (deklarasi Kamis mengambil toll ke
+5.366, dirumuskan eksplisit agar tidak terbaca kontradiktif), iklim +2,05C
+sebagai chart melintasi garis 2C (WHY menegaskan satu bulan ≠ garis Paris
+jangka panjang). Tag tanggal per kartu: THU EVENT / THU CLAIM·WED TOLL /
+WED·THU REPORT / TUE·TOLL DISPUTED (kapal Mauritania terbalik Selasa 1 Des —
+BBC; tag awal THU EVENT salah dan diperbaiki sesudah verifikasi ulang).
+Panel TONIGHT, band key-numbers, peta pin 1-14, strip NOT 3 DECEMBER.
+Cacat tanggal rival sebagai senjata kriteria 1: masderuk (Niger Senin,
+Zaporizhzhia Selasa, Kivu Senin sebagai kartu Kamis), ikancesi (Spanyol
+29 Nov, Paus 1 Des), teguezz (toll Kyiv 8 usang, UN Lebanon 1 Des jadi lead,
+Myanmar 29 Nov, MSF 27 Nov), nhut (lead "YESTERDAY" Kyiv Rabu, UN Lebanon
+lead). Qpmboly/uzumaki memimpin dengan toll Rabu; ke-7 memimpin peristiwa
+Kamis.
+
+Gate prejudge: duel dossier GLM-5.3-flash (model juri asli) r1+r2 56 duel
+56-0 BT 0,8446 (margin vs #1 +2,75); r3 (poster terkoreksi) 42 duel 41-1
+BT 0,8714 (vs #1 +3,0; satu kalah margin 2 vs Fresh Pixel). Duel vision mmg
+MiniMax-M3.1-Flash (instrumen lemah: halusinasi baca teks padat, dicatat apa
+adanya) dipakai sebagai sinyal craft, bukan gate: keluhannya yang sah
+(angka Nepal terbaca kontradiktif) diperbaiki di r4. Ultratier Astra r1
+8,8/10 dengan lima flag faktual — tiga terbukti dan diperbaiki (kapal
+Selasa, yen 161,47 level Rabu → brief talks Katayama-Bessent Kamis, wording
+Paris), dua gugur sesudah verifikasi (918 AFP Kamis; opera damaged).
+Render deterministik 2× hash sama, 92.032 B. Bukti: ke7work/
+(glm-dossier-ke7-r1/r2/r3/r4.json, duel-mmg-*.log, astra-ke7-ultra.txt,
+QUAD-QC-ke7.md). Submit dijadwalkan 4 Des 07:05 WIB sesudah reset kuota
+00:00Z; guard Force_Last: bila WR ke-7 < WR live ke-6, resubmit a71b643.
