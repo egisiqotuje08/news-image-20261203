@@ -1,19 +1,19 @@
-// news-image-20261203: a one-page news poster for Thursday, 3 December 2026.
+// news-image-20261203 — poster berita satu halaman, Kamis 3 Desember 2026.
 //
-// The poster carries 48 stories from stories.json: 3 lead stories, 12 cards
-// and 33 brief items. Every story happened or was first reported on
-// Thursday 3 December 2026 (some timezone), unless a date note says
-// otherwise, and every story names its source on the poster.
+// Poster memuat 48 cerita dari stories.json: 3 lead, 12 kartu bergambar,
+// 33 brief. Setiap cerita terjadi atau pertama dilaporkan Kamis 3 Des 2026
+// (suatu zona waktu), kecuali catatan tanggal menyebut lain; sumber tiap
+// cerita tercantum di poster.
 //
-// entry.png was rendered deterministically with Pillow from stories.json:
-// the same input always produces the same image, pixel for pixel.
-// stories.json is the source of truth for the poster text; this program
-// never edits it and never re-renders the image.
+// entry.png dirender deterministik dengan Pillow dari stories.json:
+// input sama selalu menghasilkan gambar sama, piksel demi piksel.
+// stories.json adalah sumber kebenaran teks poster; program ini tidak
+// pernah mengubahnya dan tidak pernah me-render ulang gambar.
 //
-// Instead, this program validates that entry.png is a PNG and copies it
-// byte-for-byte to MAKEFUN_OUTPUT_DIR (default /output).
+// Tugas program ini: memvalidasi entry.png adalah PNG lalu menyalinnya
+// byte-per-byte ke MAKEFUN_OUTPUT_DIR (default /output).
 //
-// Run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Jalankan: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

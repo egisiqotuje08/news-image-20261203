@@ -42,8 +42,8 @@ leads, every pictured story carries its Thursday timestamp, and the DATE CHECK
 box is expanded so earlier stories are named with their true dates instead of
 being dressed up as Thursday's news.
 
-Every story names its sources on the poster; the full story data is in
-`stories.json`.
+Every story names its sources on the poster itself; the complete story
+dataset behind the poster lives in `stories.json`.
 
 ## How it is built
 
