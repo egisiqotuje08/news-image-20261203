@@ -150,10 +150,10 @@ def icon_boat(d, x, y, s):
 PANELS = [
     dict(tag="EUROPE · WAR", color=RED, icon=icon_drone, num="24 DEAD",
          head=["RUSSIAN DRONES HIT", "GERMAN EMBASSY"],
-         sub="Strikes across Ukraine;\n8 killed in Kyiv, the capital"),
+         sub="24 killed across Ukraine;\n8 of them in Kyiv, the capital"),
     dict(tag="ASIA · DIPLOMACY", color=GREEN, icon=icon_train, num="44 YEARS",
          head=["KIM IN BEIJING:", "FIRST STATE VISIT"],
-         sub="First since 1982; Xi pledges ties;\nKim heads home today"),
+         sub="N. Korea's first since 1982;\nXi pledges ties; Kim heads home"),
     dict(tag="SOUTH ASIA · POLITICS", color=GOLD, icon=icon_parliament, num="850 SEATS",
          head=["INDIA VOTES ON", "33% FOR WOMEN"],
          sub="Upper house decides today;\nlower house said yes 363–166"),
